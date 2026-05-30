@@ -1,0 +1,20 @@
+[submodule "references/author_skills/literature-digest"]
+	path = references/author_skills/literature-digest
+	url = https://github.com/leike0813/agent-skills
+	branch = skill/literature-digest
+[submodule "references/author_skills/tag-regulator"]
+	path = references/author_skills/tag-regulator
+	url = https://github.com/leike0813/agent-skills
+	branch = skill/tag-regulator
+[submodule "references/author_skills/literature-explainer"]
+	path = references/author_skills/literature-explainer
+	url = https://github.com/leike0813/agent-skills
+	branch = skill/literature-explainer
+[submodule "references/author_skills/review-master"]
+	path = references/author_skills/review-master
+	url = https://github.com/leike0813/agent-skills
+	branch = skill/review-master
+[submodule "references/author_skills/paper-condenser"]
+	path = references/author_skills/paper-condenser
+	url = https://github.com/leike0813/agent-skills
+	branch = skill/paper-condenser
